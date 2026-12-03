@@ -457,6 +457,16 @@
       html[data-theme="dark"] .article .regs-source a { color: #e9d9a8; }
       .article .regs-source a:hover { text-decoration: underline; }
 
+      /* ---- constitution-day article (politics category only) ---- */
+      #const-article[hidden] { display: none; }
+      .article .const-subtitle { text-align: center; font-weight: 800; color: var(--green-800); margin-bottom: 16px; line-height: 2; }
+      html[data-theme="dark"] .article .const-subtitle { color: #e9d9a8; }
+      .article .const-h { margin: 22px 0 12px; font-size: 1.12rem; font-weight: 900; line-height: 1.9; color: var(--green-900); }
+      html[data-theme="dark"] .article .const-h { color: #f3e9c8; }
+      .article .const-line { margin-bottom: 10px; }
+      .article .const-closing { font-weight: 800; color: var(--green-900); }
+      html[data-theme="dark"] .article .const-closing { color: #f3e9c8; }
+
       /* ---- international sub-branches (display-only placeholders) ---- */
       .intl-subs { margin-top: 24px; }
       .intl-subs[hidden] { display: none; }
@@ -735,7 +745,7 @@
 
       /* blocks revealed inside a view (province news, shop, intl extras,
          status notes) enter with the same soft fade-rise as the views */
-      #province-news:not([hidden]), #cat-article:not([hidden]), #regs-article:not([hidden]), #cat-links:not([hidden]), .intl-about:not([hidden]), .intl-news:not([hidden]), .intl-subs:not([hidden]),
+      #province-news:not([hidden]), #cat-article:not([hidden]), #regs-article:not([hidden]), #const-article:not([hidden]), #cat-links:not([hidden]), .intl-about:not([hidden]), .intl-news:not([hidden]), .intl-subs:not([hidden]),
       .intl-video:not([hidden]), .shop:not([hidden]), #intl-soon:not([hidden]),
       .form-status:not([hidden]) { animation: viewIn var(--dur-3) var(--ease) both; }
       .reveal.in { animation: rise .5s var(--ease) both; }
@@ -1116,6 +1126,61 @@
             <b>مطالب این بخش به‌زودی منتشر می‌شود.</b><br />
             نخستین نوشته‌های این بخش در حال آماده‌سازی است و به‌زودی همین‌جا منتشر خواهد شد.
           </div>
+
+          <!-- ۱۲ آذر، سالروز تصویب قانون اساسی: rendered only inside the
+               politics category, as the newest item of that section; the
+               owner's text reproduced word for word, with the headline
+               and the first paragraph always visible and the rest behind
+               the same read-more pattern as the social article -->
+          <article class="article glass" id="const-article" hidden>
+            <h3 class="article-title">۱۲ آذر — سالروز تصویب قانون اساسی جمهوری اسلامی ایران</h3>
+            <p class="regs-meta">۱۲ آذر ۱۴۰۵</p>
+            <p class="const-subtitle">مهم‌ترین قوانین و مقررات مرتبط با جامعه عشایری ایران جهت آگاهی</p>
+            <p>جامعه عشایری به‌عنوان یکی از ارکان تولید، امنیت غذایی، حفاظت از منابع طبیعی و پاسداری از میراث فرهنگی کشور، در قوانین و مقررات جمهوری اسلامی ایران از حقوق و حمایت‌های مشخصی برخوردار است:</p>
+            <div class="more" id="const-more-text">
+              <h4 class="const-h">اصول قانون اساسی</h4>
+              <p class="const-line">اصل ۳: رفع تبعیضات ناروا و ایجاد امکانات عادلانه</p>
+              <p class="const-line">اصل ۱۹: برخورداری برابر اقوام و قبایل از حقوق</p>
+              <p class="const-line">اصل ۲۰: حمایت یکسان قانون از همه افراد ملت</p>
+              <p class="const-line">اصل ۲۱: حمایت از حقوق زنان.</p>
+              <p class="const-line">اصل ۲۸: حق اشتغال و برخورداری از فرصت‌های برابر شغلی</p>
+              <p class="const-line">اصل ۲۹: حق برخورداری از تأمین اجتماعی، بهداشت و درمان.</p>
+              <p class="const-line">اصل ۳۰: حق آموزش و پرورش رایگان</p>
+              <p class="const-line">اصل ۳۱: حق برخورداری از مسکن مناسب</p>
+              <p class="const-line">اصل ۴۳: تأمین نیازهای اساسی و ریشه‌کنی فقر و محرومیت</p>
+              <p class="const-line">اصل ۴۵: تعیین تکلیف انفال و ثروت‌های عمومی از جمله مراتع</p>
+              <p class="const-line">اصل ۴۸: منع تبعیض در بهره‌برداری از منابع طبیعی و درآمدهای ملی میان مناطق مختلف کشور</p>
+              <p class="const-line">اصل ۵۰: حفاظت از محیط زیست</p>
+              <h4 class="const-h">قوانین مصوب مجلس شورای اسلامی</h4>
+              <p class="const-line">قانون تشکیلات، وظایف و انتخابات شوراهای اسلامی کشور؛ به‌ویژه ماده ۶۸ مکرر درباره تشکیل شورای عشایری برای تیره‌های کوچ‌رو با حداقل ۲۰ خانوار.</p>
+              <p class="const-line">قانون ساختار نظام جامع رفاه و تأمین اجتماعی، مصوب ۱۳۸۳</p>
+              <p class="const-line">قانون الحاق صندوق بیمه اجتماعی روستاییان و عشایر به فهرست نهادها و مؤسسات عمومی غیردولتی، مصوب ۱۳۸۷</p>
+              <p class="const-line">قانون افزایش بهره‌وری بخش کشاورزی و منابع طبیعی، مصوب ۱۳۸۹</p>
+              <p class="const-line">قانون نظام جامع دامپروری کشور، مصوب ۱۳۸۸.</p>
+              <p class="const-line">قانون توزیع عادلانه آب، مصوب ۱۳۶۱</p>
+              <p class="const-line">قانون حفاظت و بهره‌برداری از جنگل‌ها و مراتع، مصوب ۱۳۴۶.</p>
+              <p class="const-line">قانون ملی شدن جنگل‌ها و مراتع کشور، مصوب ۱۳۴۱</p>
+              <p class="const-line">قانون برنامه پنج‌ساله هفتم پیشرفت، به‌ویژه ماده ۵۱ و احکام مرتبط با توسعه روستایی و عشایری</p>
+              <h4 class="const-h">آیین‌نامه‌ها و مقررات اجرایی</h4>
+              <p class="const-line">آیین‌نامه ساماندهی عشایر، مصوب ۱۴ فروردین ۱۳۸۴؛ در زمینه ساماندهی کوچ، حمایت از اسکان داوطلبانه، خدمات‌رسانی، زیرساخت‌ها و معیشت عشایرو آیین نامه ها و دستورالعمل های دیگر</p>
+              <p class="const-line">آیین‌نامه بیمه اجتماعی روستاییان و عشایر، مصوب ۱۲ بهمن ۱۳۸۳ و اصلاحات بعدی.</p>
+              <p class="const-line">اساسنامه صندوق بیمه اجتماعی کشاورزان، روستاییان و عشایر و اصلاحات آن</p>
+              <p class="const-line">آیین‌نامه اجرایی ماده ۳۳ اصلاحی قانون حفاظت و بهره‌برداری از جنگل‌ها و مراتع، مصوب ۱۳۹۴</p>
+              <h4 class="const-h">تکلیف مهم برنامه هفتم پیشرفت</h4>
+              <p>ماده ۵۱ قانون برنامه هفتم، با تأکید بر توسعه و آبادانی مناطق روستایی و عشایری، ارتقای درآمد، ایجاد معیشت پایدار، توسعه تولید و اشتغال، رفع فقر و محرومیت و بهبود کیفیت زندگی جامعه عشایری، تکالیف مشخصی را برای دستگاه‌های اجرایی پیش‌بینی کرده است.</p>
+              <p>قانون اساسی، حقوق برابر شهروندی را برای همه ایرانیان به رسمیت شناخته است. جامعه عشایری نیز حق دارد از آموزش، بهداشت، درمان، تأمین اجتماعی، زیرساخت، اشتغال، تولید و فرصت‌های برابر توسعه برخوردار باشد.</p>
+              <p>قانون زمانی در زندگی مردم معنا پیدا می‌کند که از متن مصوبات به میدان عمل برسد، از شهر تا روستا، از ییلاق تا قشلاق و در تمام مسیرهای کوچ</p>
+              <p class="const-closing">✍️ عدالت برای عشایر، فقط تصویب قانون نیست، اجرای عادلانه قانون و دسترسی واقعی به حقوق قانونی است</p>
+            </div>
+            <button class="btn more-btn" type="button" id="const-more-btn" aria-expanded="false" aria-controls="const-more-text">
+              ادامه مطلب
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <button class="btn share-btn-article share-open" type="button" data-share-title="۱۲ آذر — سالروز تصویب قانون اساسی جمهوری اسلامی ایران" data-share-url="https://navidgharibshahi-bit.github.io/" data-share-site="1" data-share-lang="fa">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="12" r="2.6"/><circle cx="17.5" cy="5.5" r="2.6"/><circle cx="17.5" cy="18.5" r="2.6"/><path d="M8.4 10.8l6.8-4M8.4 13.2l6.8 4"/></svg>
+              اشتراک‌گذاری
+            </button>
+          </article>
 
           <!-- آیین‌نامه ساماندهی عشایر: rendered only inside the politics
                category, at the top of that section, full text with the
@@ -2844,6 +2909,7 @@
              at the top of the section, above its linked cards */
           var isPolitics = key === "politics";
           document.getElementById("regs-article").hidden = !isPolitics;
+          document.getElementById("const-article").hidden = !isPolitics;
           /* long texts in a category start collapsed: only the opening
              part shows, the rest opens with the read-more button */
           var articleMoreText = document.getElementById("article-more-text");
@@ -2861,6 +2927,14 @@
             regsMoreText.style.maxHeight = "0px";
             regsMoreBtn.setAttribute("aria-expanded", "false");
             regsMoreBtn.firstChild.textContent = "ادامه مطلب ";
+          }
+          var constMoreText = document.getElementById("const-more-text");
+          var constMoreBtn = document.getElementById("const-more-btn");
+          if (constMoreText && constMoreBtn) {
+            constMoreText.classList.remove("open");
+            constMoreText.style.maxHeight = "0px";
+            constMoreBtn.setAttribute("aria-expanded", "false");
+            constMoreBtn.firstChild.textContent = "ادامه مطلب ";
           }
           /* verified linked items for this category (if any): render the
              cards; a category with real linked content no longer shows the
@@ -3231,6 +3305,20 @@
             regsMoreTextEl.style.maxHeight = open ? regsMoreTextEl.scrollHeight + "px" : "0px";
             regsMoreBtnEl.setAttribute("aria-expanded", open ? "true" : "false");
             regsMoreBtnEl.firstChild.textContent = open ? "بستن " : "ادامه مطلب ";
+          });
+        }
+
+        /* read-more for the constitution-day article inside the politics
+           category: same soft pattern — headline and first paragraph show
+           first, the full list of laws opens softly */
+        var constMoreBtnEl = document.getElementById("const-more-btn");
+        var constMoreTextEl = document.getElementById("const-more-text");
+        if (constMoreBtnEl && constMoreTextEl) {
+          constMoreBtnEl.addEventListener("click", function () {
+            var open = constMoreTextEl.classList.toggle("open");
+            constMoreTextEl.style.maxHeight = open ? constMoreTextEl.scrollHeight + "px" : "0px";
+            constMoreBtnEl.setAttribute("aria-expanded", open ? "true" : "false");
+            constMoreBtnEl.firstChild.textContent = open ? "بستن " : "ادامه مطلب ";
           });
         }
 
