@@ -461,19 +461,6 @@
       html[data-theme="dark"] .article .regs-source a { color: #e9d9a8; }
       .article .regs-source a:hover { text-decoration: underline; }
 
-      /* ---- nomad-day proposal record (politics category only, newest
-         item at the top of that section): the same article pattern,
-         set apart with a gold ring so the documented record stands
-         out without breaking the section's look ---- */
-      #day-article[hidden] { display: none; }
-      .article.day-article {
-        background: var(--glass-bg-strong);
-        border-color: rgba(193,154,63,.55);
-        box-shadow: var(--inner-hi), 0 0 0 2px rgba(193,154,63,.35), var(--glass-shadow);
-      }
-      .article.day-article .article-title { margin-bottom: 14px; }
-      .article .day-source { margin: 18px 0 6px; padding-top: 14px; border-top: 1px dashed var(--glass-border); font-size: .9rem; text-align: start; }
-      .article .day-source .ltr { direction: ltr; unicode-bidi: isolate; display: inline-block; }
 
       /* ---- constitution-day article (politics category only) ---- */
       #const-article[hidden] { display: none; }
@@ -763,7 +750,7 @@
 
       /* blocks revealed inside a view (province news, shop, intl extras,
          status notes) enter with the same soft fade-rise as the views */
-      #province-news:not([hidden]), #cat-article:not([hidden]), #regs-article:not([hidden]), #const-article:not([hidden]), #day-article:not([hidden]), #cat-links:not([hidden]), .intl-about:not([hidden]), .intl-news:not([hidden]), .intl-subs:not([hidden]),
+      #province-news:not([hidden]), #cat-article:not([hidden]), #regs-article:not([hidden]), #const-article:not([hidden]), #cat-links:not([hidden]), .intl-about:not([hidden]), .intl-news:not([hidden]), .intl-subs:not([hidden]),
       .intl-video:not([hidden]), .shop:not([hidden]), #intl-soon:not([hidden]),
       .form-status:not([hidden]) { animation: viewIn var(--dur-3) var(--ease) both; }
       .reveal.in { animation: rise .5s var(--ease) both; }
@@ -1172,28 +1159,6 @@
             نخستین نوشته‌های این بخش در حال آماده‌سازی است و به‌زودی همین‌جا منتشر خواهد شد.
           </div>
 
-          <!-- پیشنهاد تفکیک روز ملی عشایر از روز ملی روستا: the documented
-               record, rendered only inside the politics category at the
-               top of that section; the text reproduced word for word,
-               with the headline and the first paragraph always visible
-               and the rest behind the same read-more pattern -->
-          <article class="article glass day-article" id="day-article" hidden>
-            <h3 class="article-title">پیشنهاد تفکیک روز ملی عشایر از روز ملی روستا</h3>
-            <p>در مهرماه ۱۴۰۲، نوید غریب شاهی، پژوهشگر حوزه عشایر، در دو برنامه صداوسیما پیشنهاد کرد روز ملی عشایر از روز ملی روستا تفکیک شود؛ نخست در برنامه «صبح بخیر ایران» در ۱۶ مهر ۱۴۰۲ و سپس در برنامه «گفتگوی اقتصادی» رادیو گفت‌وگو در ۱۷ مهر ۱۴۰۲.</p>
-            <div class="more" id="day-more-text">
-              <p>در گزارش رادیو گفت‌وگو از آن برنامه، جمله پایانی چنین آمده است: «وی به وزارت فرهنگ و ارشاد اسلامی پیشنهاد کرد که روز ملی عشایر را از روز ملی روستا تفکیک کنند و یک روز جداگانه برای عشایر در نظر بگیرند تا به این جامعه هم رسیدگی شود».</p>
-              <p>امروز که روز عشایر از روز روستا جدا شده و ۲۹ اردیبهشت به عنوان «روز عشایر» در تقویم ثبت شده است، این سند نشان می‌دهد مطالبه تفکیک این دو روز در مهر ۱۴۰۲ به‌صورت علنی مطرح شده بود؛ مطالبه‌ای برای آنکه جامعه عشایری، با همه نقشش در تولید و توسعه کشور، روزی جداگانه داشته باشد و به این جامعه هم رسیدگی شود.</p>
-              <p class="day-source">منبع: برنامه «گفتگوی اقتصادی» رادیو گفت‌وگو، ۱۷ مهر ۱۴۰۲، کد خبر ۱۲۶۷۹۷۲، <span class="ltr">seda.ir/sh/?4944269</span>؛ فیلم برنامه «صبح بخیر ایران»، ۱۶ مهر ۱۴۰۲.</p>
-            </div>
-            <button class="btn more-btn" type="button" id="day-more-btn" aria-expanded="false" aria-controls="day-more-text">
-              ادامه مطلب
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-            </button>
-            <button class="btn share-btn-article share-open" type="button" data-share-title="پیشنهاد تفکیک روز ملی عشایر از روز ملی روستا" data-share-url="https://navidgharibshahi-bit.github.io/" data-share-site="1" data-share-lang="fa">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="12" r="2.6"/><circle cx="17.5" cy="5.5" r="2.6"/><circle cx="17.5" cy="18.5" r="2.6"/><path d="M8.4 10.8l6.8-4M8.4 13.2l6.8 4"/></svg>
-              اشتراک‌گذاری
-            </button>
-          </article>
 
           <!-- ۱۲ آذر، سالروز تصویب قانون اساسی: rendered only inside the
                politics category; the
@@ -3356,7 +3321,6 @@
           /* the politics category carries the full آیین‌نامه ساماندهی عشایر
              at the top of the section, above its linked cards */
           var isPolitics = key === "politics";
-          document.getElementById("day-article").hidden = !isPolitics;
           document.getElementById("regs-article").hidden = !isPolitics;
           document.getElementById("const-article").hidden = !isPolitics;
           /* long texts in a category start collapsed: only the opening
@@ -3384,14 +3348,6 @@
             constMoreText.style.maxHeight = "0px";
             constMoreBtn.setAttribute("aria-expanded", "false");
             constMoreBtn.firstChild.textContent = "ادامه مطلب ";
-          }
-          var dayMoreText = document.getElementById("day-more-text");
-          var dayMoreBtn = document.getElementById("day-more-btn");
-          if (dayMoreText && dayMoreBtn) {
-            dayMoreText.classList.remove("open");
-            dayMoreText.style.maxHeight = "0px";
-            dayMoreBtn.setAttribute("aria-expanded", "false");
-            dayMoreBtn.firstChild.textContent = "ادامه مطلب ";
           }
           /* verified linked items for this category (if any): render the
              cards; a category with real linked content no longer shows the
@@ -3779,19 +3735,6 @@
           });
         }
 
-        /* read-more for the nomad-day proposal record inside the politics
-           category: same soft pattern — headline and first paragraph show
-           first, the rest of the documented text opens softly */
-        var dayMoreBtnEl = document.getElementById("day-more-btn");
-        var dayMoreTextEl = document.getElementById("day-more-text");
-        if (dayMoreBtnEl && dayMoreTextEl) {
-          dayMoreBtnEl.addEventListener("click", function () {
-            var open = dayMoreTextEl.classList.toggle("open");
-            dayMoreTextEl.style.maxHeight = open ? dayMoreTextEl.scrollHeight + "px" : "0px";
-            dayMoreBtnEl.setAttribute("aria-expanded", open ? "true" : "false");
-            dayMoreBtnEl.firstChild.textContent = open ? "بستن " : "ادامه مطلب ";
-          });
-        }
 
         /* read-more for the English introduction inside the international view */
         var intlMoreBtn = document.getElementById("intl-more-btn");
